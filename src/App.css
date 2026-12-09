@@ -1,0 +1,667 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: linear-gradient(135deg, #f5f3ff, #e0f2fe, #fdf2f8);
+    color: #1e293b;
+    line-height: 1.6;
+    font-size: 16px;
+}
+
+/* =========================
+   HEADER & FOOTER
+========================= */
+
+header,
+footer {
+    background: linear-gradient(120deg, #0f172a, #4338ca, #7c3aed);
+    color: white;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(15, 23, 42, 0.2);
+}
+
+header h1 {
+    font-family: "Segoe UI", sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-size: 3rem;
+    font-weight: 800;
+    text-shadow: 2px 3px 8px rgba(0, 0, 0, 0.5);
+    display: inline;
+}
+
+footer {
+    margin-top: 20px;
+    font-size: 1.4rem;
+    letter-spacing: 1px;
+}
+
+/* =========================
+   HEADER IMAGE
+========================= */
+
+header img {
+    height: 100px;
+    width: 150px;
+    border-radius: 50%;
+    vertical-align: middle;
+    object-fit: cover;
+    border: 3px solid white;
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.4);
+    transition: transform 0.4s ease;
+}
+
+header img:hover {
+    transform: rotate(5deg) scale(1.08);
+}
+
+header div {
+    text-align: right;
+    padding-right: 10px;
+}
+
+/* =========================
+   MAIN SECTION
+========================= */
+
+#main {
+    min-height: 500px;
+    padding: 30px 20px;
+}
+
+#main h2 {
+    color: #6d28d9;
+    text-align: center;
+    font-size: 2.8rem;
+    margin-bottom: 25px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+/* =========================
+   MIDDLE CONTENT
+========================= */
+
+.middle {
+    width: 280px;
+    margin: 20px auto;
+    padding: 25px;
+    background: rgba(255, 255, 255, 0.75);
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(79, 70, 229, 0.15);
+    backdrop-filter: blur(10px);
+}
+
+/* =========================
+   NAVIGATION
+========================= */
+
+nav {
+    background: linear-gradient(90deg, #111827, #312e81);
+    padding: 15px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 12px 22px;
+    margin: 3px;
+    font-size: 1.5rem;
+    font-weight: 600;
+    border-radius: 30px;
+    transition: all 0.3s ease;
+}
+
+nav a:hover {
+    background: linear-gradient(135deg, #a78bfa, #38bdf8);
+    color: #111827;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(56, 189, 248, 0.3);
+}
+
+/* =========================
+   PRODUCT GALLERY
+========================= */
+
+#gallary {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+    width: 90%;
+    margin: 30px auto;
+    justify-content: center;
+    background: linear-gradient(135deg, #ede9fe, #dbeafe);
+    padding: 30px;
+    border-radius: 20px;
+}
+
+/* PRODUCT CARD */
+
+#gallary div {
+    width: 250px;
+    border: 1px solid rgba(139, 92, 246, 0.2);
+    text-align: center;
+    padding: 20px;
+    border-radius: 18px;
+    background: linear-gradient(145deg, #ffffff, #f8fafc);
+    box-shadow: 0 8px 20px rgba(30, 41, 59, 0.12);
+    transition: all 0.4s ease;
+    overflow: hidden;
+}
+
+#gallary div:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 35px rgba(99, 102, 241, 0.25);
+    border-color: #8b5cf6;
+}
+
+/* PRODUCT IMAGE */
+
+#gallary div img {
+    height: 150px;
+    width: 180px;
+    object-fit: contain;
+    border-radius: 12px;
+    transition: transform 0.4s ease;
+}
+
+#gallary div img:hover {
+    transform: scale(1.08);
+}
+
+/* PRODUCT TITLE */
+
+#gallary div h3 {
+    font-size: 2rem;
+    color: #312e81;
+    margin: 12px 0;
+}
+
+/* PRODUCT PRICE */
+
+#gallary div p {
+    color: #059669;
+    font-size: 1.8rem;
+    font-weight: bold;
+}
+
+/* OLD PRICE */
+
+.hasoffer {
+    text-decoration: line-through;
+    color: #94a3b8;
+    font-size: 1.4rem;
+}
+
+/* PRODUCT LIST */
+
+#gallary div ul {
+    margin-top: 10px;
+    padding-left: 20px;
+}
+
+#gallary div ul li {
+    text-align: left;
+    color: #475569;
+    font-size: 1.3rem;
+    padding: 3px;
+}
+
+
+/* PRODUCT DETAILS CONTAINER */
+
+.pdetails {
+    width: 95%;
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 35px;
+    text-align: center;
+    background: linear-gradient(135deg, #f8fafc, #eff6ff);
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(99, 102, 241, 0.12);
+}
+
+/* PRODUCT IMAGE */
+
+.pdetails img {
+    width: 200px;
+    height: 220px;
+    object-fit: contain;
+    padding: 15px;
+    background: white;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(30, 41, 59, 0.12);
+    transition: transform 0.3s ease;
+}
+
+.pdetails img:hover {
+    transform: scale(1.05);
+}
+
+/* PRODUCT TITLE */
+
+.title {
+    font-size: 30px;
+    font-weight: 800;
+    color: #7c3aed;
+    margin: 20px 0;
+    text-align: center;
+}
+
+/* DESCRIPTION - LEFT ALIGN */
+
+.pdetails .description {
+    display: block;
+    width: 100%;
+    max-width: 850px;
+    margin: 20px auto;
+    padding: 0 15px;
+    font-size: 16px;
+    color: #475569;
+    line-height: 1.8;
+    text-align: left !important;
+}
+
+/* PRODUCT INFORMATION */
+
+.pdetails p {
+    font-size: 16px;
+    color: #334155;
+    margin: 10px 0;
+}
+
+/* PRICE */
+
+.pdetails .price {
+    font-size: 25px;
+    font-weight: bold;
+    color: #059669;
+}
+
+/* RATING */
+
+.pdetails .rating {
+    font-size: 17px;
+    color: #f59e0b;
+    font-weight: 600;
+}
+
+/* COUNT */
+
+.pdetails .count {
+    font-size: 16px;
+    color: #64748b;
+}
+
+/* ADD TO CART BUTTON */
+
+.pdetails button {
+    margin-top: 20px;
+    padding: 14px 35px;
+    font-size: 16px;
+    font-weight: 700;
+    color: white;
+    background: linear-gradient(135deg, #7c3aed, #4f46e5);
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    box-shadow: 0 6px 18px rgba(124, 58, 237, 0.25);
+    transition: all 0.3s ease;
+}
+
+.pdetails button:hover {
+    transform: translateY(-3px);
+    background: linear-gradient(135deg, #6d28d9, #4338ca);
+    box-shadow: 0 10px 25px rgba(124, 58, 237, 0.35);
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+    .pdetails {
+        padding: 20px;
+    }
+
+    .title {
+        font-size: 24px;
+    }
+
+    .pdetails .description {
+        font-size: 14px;
+        text-align: left !important;
+    }
+
+    .pdetails img {
+        width: 160px;
+        height: 180px;
+    }
+}
+
+
+/* =========================
+   TITLE
+========================= */
+
+.title {
+    text-align: center;
+    color: #7c3aed;
+    font-size: 2.8rem;
+    font-weight: 800;
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+}
+
+/* =========================
+   TABLE
+========================= */
+
+table {
+    border-collapse: separate;
+    border-spacing: 0;
+    margin: 25px auto;
+    width: 85%;
+    overflow: hidden;
+    border-radius: 12px;
+    background: white;
+    box-shadow: 0 8px 25px rgba(30, 41, 59, 0.12);
+}
+
+thead tr {
+    background: linear-gradient(90deg, #4f46e5, #7c3aed);
+    color: white;
+}
+
+th,
+td {
+    padding: 15px;
+    text-align: center;
+    font-size: 1.4rem;
+}
+
+th {
+    font-size: 1.5rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+tbody tr:nth-child(odd) {
+    background-color: #f5f3ff;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #eff6ff;
+}
+
+tbody tr {
+    transition: all 0.3s ease;
+}
+
+tbody tr:hover {
+    background: #ddd6fe;
+    transform: scale(1.01);
+}
+
+/* =========================
+   BUTTONS
+========================= */
+
+button {
+    background: linear-gradient(135deg, #6366f1, #8b5cf6);
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 30px;
+    font-size: 1.5rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 15px rgba(99, 102, 241, 0.25);
+}
+
+button:hover {
+    transform: translateY(-3px);
+    background: linear-gradient(135deg, #7c3aed, #2563eb);
+    box-shadow: 0 8px 20px rgba(99, 102, 241, 0.35);
+}
+
+/* =========================
+   CART LINK
+========================= */
+
+header div a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    background: linear-gradient(135deg, #6366f1, #8b5cf6);
+    color: white;
+    padding: 12px 22px;
+    text-decoration: none;
+    font-size: 1.6rem;
+    font-weight: bold;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 30px;
+    box-shadow: 0 5px 15px rgba(99, 102, 241, 0.3);
+    transition: all 0.3s ease;
+}
+
+header div a:hover {
+    background: linear-gradient(135deg, #a78bfa, #38bdf8);
+    color: #0f172a;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(56, 189, 248, 0.35);
+}
+
+/* CART COUNT */
+
+.cart-count {
+    background: white;
+    color: #7c3aed;
+    min-width: 22px;
+    height: 22px;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+/* =========================
+   CART PAGE
+========================= */
+
+.cart-container {
+    width: 90%;
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 25px;
+    background: rgba(255, 255, 255, 0.85);
+    border-radius: 20px;
+    box-shadow: 0 8px 30px rgba(99, 102, 241, 0.15);
+}
+
+.cart-container h2 {
+    text-align: center;
+    font-size: 2.8rem;
+    color: #6d28d9;
+    margin-bottom: 25px;
+}
+
+.cart-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 20px;
+    margin-bottom: 15px;
+    background: linear-gradient(135deg, #f5f3ff, #eff6ff);
+    border: 1px solid #ddd6fe;
+    border-radius: 15px;
+    transition: all 0.3s ease;
+}
+
+.cart-item:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(99, 102, 241, 0.15);
+}
+
+.cart-item img {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+    background: white;
+    padding: 10px;
+    border-radius: 12px;
+}
+
+.cart-item h3 {
+    font-size: 1.8rem;
+    color: #312e81;
+}
+
+.cart-item p {
+    font-size: 1.5rem;
+    color: #059669;
+    font-weight: bold;
+}
+
+.cart-item input {
+    width: 65px;
+    padding: 10px;
+    border: 1px solid #c4b5fd;
+    border-radius: 10px;
+    font-size: 1.5rem;
+    text-align: center;
+    outline: none;
+}
+
+.cart-item input:focus {
+    border-color: #7c3aed;
+    box-shadow: 0 0 8px rgba(124, 58, 237, 0.2);
+}
+
+.cart-item button {
+    background: linear-gradient(135deg, #ef4444, #ec4899);
+    padding: 10px 18px;
+}
+
+.cart-item button:hover {
+    background: linear-gradient(135deg, #dc2626, #be185d);
+}
+
+/* CART TOTAL */
+
+.cart-total {
+    margin-top: 25px;
+    padding: 25px;
+    text-align: right;
+    background: linear-gradient(135deg, #ede9fe, #dbeafe);
+    border-radius: 15px;
+}
+
+.cart-total h3 {
+    font-size: 2.4rem;
+    color: #312e81;
+    margin-bottom: 15px;
+}
+
+.cart-total span {
+    color: #059669;
+    font-size: 2.4rem;
+    font-weight: bold;
+}
+
+/* EMPTY CART */
+
+.empty-cart {
+    text-align: center;
+    padding: 50px 20px;
+    background: white;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(99, 102, 241, 0.12);
+}
+
+.empty-cart h3 {
+    font-size: 2.4rem;
+    color: #6d28d9;
+    margin-bottom: 15px;
+}
+
+.empty-cart p {
+    font-size: 1.6rem;
+    color: #64748b;
+    margin-bottom: 20px;
+}
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 768px) {
+
+    header h1 {
+        font-size: 2.2rem;
+    }
+
+    header img {
+        width: 100px;
+        height: 100px;
+    }
+
+    #gallary {
+        width: 100%;
+        padding: 15px;
+        gap: 15px;
+    }
+
+    #gallary div {
+        width: 100%;
+        max-width: 300px;
+    }
+
+    table {
+        width: 100%;
+    }
+
+    th,
+    td {
+        padding: 8px;
+        font-size: 1.2rem;
+    }
+
+    nav a {
+        padding: 10px 15px;
+    }
+
+    .cart-container {
+        width: 100%;
+        padding: 15px;
+    }
+
+    .cart-item {
+        flex-wrap: wrap;
+        justify-content: center;
+        text-align: center;
+    }
+
+    .cart-item img {
+        width: 80px;
+        height: 80px;
+    }
+
+    .cart-total {
+        text-align: center;
+    }
+}
